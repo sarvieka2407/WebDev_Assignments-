@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Profile Card</title>
+          <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+    .card{
+        display: flex; 
+        background-color:#C7B087; 
+        height: 450px; 
+        width: 600px; 
+        border-radius: 16px; 
+        margin: auto; 
+        box-shadow: 5px 5px 10px gray;
+        position: relative;
+         }
+
+    img{
+        display: flex;
+        height: 150px; 
+        width: 150px; 
+        padding: 5px; 
+        margin: 20px;
+        border: 1px solid black;
+        object-fit: cover;
+        border-radius: 50%;
+        position:absolute;
+        right: 200px; 
+    }
+
+    img:hover{
+
+        background-color: #142A4D;
+    }
+
+    .button{
+        
+        flex-direction:column; 
+    }
+
+    button:hover{
+        background-color: #233f6e;
+    }
+
+    #portfolio{
+        background-color: #142A4D;
+        color: white; 
+        border-radius: 5px; 
+        height: 50px; 
+        width: 550px; 
+        margin: 20px; 
+        cursor: pointer;
+        font-family: 'Poppins', sans-serif;
+        position: absolute ;
+        top: 290px; 
+    }
+
+
+    #contact{
+        background-color: #142A4D;
+        color: white; 
+        border-radius: 5px; 
+        height: 50px; 
+        width: 550px; 
+        margin: 20px; 
+        cursor: pointer;
+        font-family: 'Poppins', sans-serif;
+        position: absolute ;
+        top: 360px; 
+
+    }
+
+    h1{
+          display: flex;
+          font-family: 'Poppins', sans-serif;
+          text-align: center;
+          position:absolute; 
+          top: 165px; 
+          right: 160px; 
+
+    }
+
+    .para{
+        font-family: 'Poppins', sans-serif;
+        color: rgb(0, 22, 79);
+        position:absolute; 
+          top: 220px; 
+          text-align: center; 
+        
+        
+    }
+
+    /* Media Query for small screens */
+    @media(max-width: 640px){
+            .card{
+                flex-direction: column; 
+         }
+    }
+
+</style>
+
+</head>
+<body>
+    <div class = "card">
+        <img src = "profile-img.png">
+        <button id="portfolio" class="button">Portfolio</button>
+        <button id ="contact" class ="button">Contact</button>
+        <h1>Sarvika Sharma</h1>
+       <div class = "para"> <p>Web Designer & JavaScript Enthusiast. Loves clean, creative layouts and good coffee!</p></div>
+    </div>
+</body>
+</html>
